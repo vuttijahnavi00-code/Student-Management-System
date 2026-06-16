@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Signup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-wrapper">
+  <div class="card">
+    <h2>Student Signup</h2>
+
+    <input type="text" id="name" placeholder="👤 Full Name" class="input-field">
+    <input type="email" id="email" placeholder="📧 Email" class="input-field">
+
+    <div class="pass">
+      <input type="password" id="signupPass" placeholder="🔒 Password" class="input-field">
+      <button onclick="showSignupPass()" class="eye-btn">👁</button>
+    </div>
+
+    <button onclick="signup()" class="login-btn">Signup</button>
+
+    <p class="signup-text">Already have an account?
+      <a href="login.html">Login</a>
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
